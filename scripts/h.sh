@@ -34,11 +34,7 @@ git clone https://github.com/mirefox/claude-ekip.git /opt/claude-ekip
 bash /opt/claude-ekip/scripts/kurulum-vps.sh
 
 # Kurulum betiğinin istediği repo klonlarını ve ayarları 'claude' kullanıcısı için şimdiden hazırla
-sudo -iu claude bash -c '
-  cd ~/projeler
-  [ -d claude-ekip ] || git clone https://github.com/mirefox/claude-ekip.git
-  bash claude-ekip/scripts/ayarlari-uygula.sh
-'
+sudo -u claude -H bash -lc 'cd ~/projeler && ( [ -d claude-ekip ] || git clone -q https://github.com/mirefox/claude-ekip.git ) && bash claude-ekip/scripts/ayarlari-uygula.sh'
 echo
 echo "==== BİTTİ ==== Günlük: $LOG"
 free -h
