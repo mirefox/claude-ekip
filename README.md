@@ -13,7 +13,7 @@ Tahsin'in VPS'inde 7/24 çalışan Claude Code kurulumu. PC kapalıyken bile tel
                                                                                      └──► GitHub (private repolar)
 ```
 - VPS'te **gelen port açılmaz**; sunucu Anthropic'e kendisi bağlanır. Firewall değişikliği gerekmez.
-- `--spawn worktree`: Telefondan açtığın her yeni oturum ayrı bir git worktree'de çalışır, aynı anda birkaç iş birbirini bozmaz.
+- `--spawn same-dir`: Oturumlar `~/projeler` klasöründe açılır; her iş için ilgili repoya (ör. `mobil-app`) girip ayrı bir dalda çalışılır.
 - İzin istekleri telefonuna **push bildirimi** olarak gelir (Claude Code'da `/config` → *Push when actions required*).
 
 ## Dosyalar

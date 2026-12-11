@@ -6,7 +6,7 @@ export PATH="$HOME/.local/bin:$PATH"
 cd "$HOME/projeler"
 
 while true; do
-  claude remote-control --spawn worktree --permission-mode default
+  claude remote-control --spawn same-dir --permission-mode default
   echo "[$(date)] remote-control kapandı, 15 sn sonra yeniden başlıyor..."
   sleep 15
 done
